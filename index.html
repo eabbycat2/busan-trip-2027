@@ -1,0 +1,99 @@
+<!-- ... existing code ... -->
+        .secret-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #EEF4F7;
+            color: var(--primary-dark);
+            border: 1px solid #A7BCC6;
+            border-radius: 7px;
+            padding: 2px 8px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 11.5px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+        .secret-pill:active {
+            transform: scale(0.97);
+        }
+<!-- ... existing code ... -->
+                <div style="margin-top:5px;"><b>電話／櫃台：</b>+82 51-754-0801｜20 樓櫃台 09:00–23:00｜9 樓行李房密碼 <button class="secret-pill" onclick="copyText('2580*', '已複製行李房密碼')">2580*</button></div>
+<!-- ... existing code ... -->
+            <div class="time-row">
+                <div class="time-col">航班</div>
+                <div class="content-col">
+                    <div class="event-title">台灣虎航 IT606 / IT607</div>
+                    <div class="guide-line">
+                        訂位代號：<button class="secret-pill" onclick="copyText('H8W7JG', '已複製訂位代號')">H8W7JG</button>
+                    </div>
+                </div>
+            </div>
+            <div class="time-row">
+                <div class="time-col">住宿</div>
+                <div class="content-col">
+                    <div class="event-title">Elmomento Gwangan</div>
+                    <div class="guide-line">
+                        Booking：<button class="secret-pill" onclick="copyText('5421588517', '已複製 Booking 確認碼')">5421588517</button>
+                        PIN：<button class="secret-pill" onclick="copyText('1961', '已複製 PIN 碼')">1961</button>
+                        行李房：<button class="secret-pill" onclick="copyText('2580*', '已複製行李房密碼')">2580*</button>
+                    </div>
+                </div>
+            </div>
+            <div class="time-row">
+                <div class="time-col">膠囊</div>
+                <div class="content-col">
+                    <div class="event-title">海雲台天空膠囊（1/19 12:00–12:30）</div>
+                    <div class="guide-line">
+                        訂單：<button class="secret-pill" onclick="copyText('RS26030507988', '已複製膠囊訂單')">RS26030507988</button>
+                        密碼：<button class="secret-pill" onclick="copyText('1755', '已複製膠囊密碼')">1755</button>
+                    </div>
+                    <div class="btn-row"><a href="https://tket.me/Ed7pVHh" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fas fa-external-link-alt"></i> 開啟電子票</a></div>
+                </div>
+            </div>
+            <div class="time-row">
+                <div class="time-col">BIG 5</div>
+                <div class="content-col">
+                    <div class="event-title">Visit Busan Pass BIG 5 核銷清單</div>
+                    <div class="guide-line">
+                        訂單：<button class="secret-pill" onclick="copyText('MRF157006', '已複製 BIG 5 訂單')">MRF157006</button>
+                        （Klook App 出示 QR Code）
+                    </div>
+<!-- ... existing code ... -->
+            <div class="time-row">
+                <div class="time-col">10:15</div>
+                <div class="content-col">
+                    <div class="event-title">雲林斗南出發 → 國道北上</div>
+                    <div class="guide-line">導遊提醒：週日車流較多，提早出發最安心。</div>
+                </div>
+            </div>
+<!-- ... existing code ... -->
+                    <div class="fold-trigger" onclick="toggleFold('d1-flight-code', this)"><span>查看訂位代號</span><i class="fas fa-chevron-down"></i></div>
+                    <div id="d1-flight-code" class="fold-panel">
+                        PNR：<button class="secret-pill" onclick="copyText('H8W7JG', '已複製訂位代號')">H8W7JG</button>｜免費 eSIM：<button class="secret-pill" onclick="copyText('JTP982161', '已複製 eSIM 訂單')">JTP982161</button>
+                    </div>
+<!-- ... existing code ... -->
+                    <div class="fold-trigger alert" onclick="toggleFold('d1-hotel-codes', this)"><span>入住密碼與 23:00 後晚入住備案</span><i class="fas fa-chevron-down"></i></div>
+                    <div id="d1-hotel-codes" class="fold-panel alert">
+                        Booking：<button class="secret-pill" onclick="copyText('5421588517', '已複製 Booking 確認碼')">5421588517</button>
+                        PIN：<button class="secret-pill" onclick="copyText('1961', '已複製 PIN 碼')">1961</button>
+                        9樓行李房：<button class="secret-pill" onclick="copyText('2580*', '已複製行李房密碼')">2580*</button><br>
+                        晚入住寄件信箱與外送備註請至「指南」頁一鍵複製。
+                    </div>
+<!-- ... existing code ... -->
+                    <div class="fold-trigger sand" onclick="toggleFold('d3-capsule', this)"><span>查看膠囊訂單與密碼</span><i class="fas fa-chevron-down"></i></div>
+                    <div id="d3-capsule" class="fold-panel sand">
+                        訂單：<button class="secret-pill" onclick="copyText('RS26030507988', '已複製膠囊訂單')">RS26030507988</button>
+                        密碼：<button class="secret-pill" onclick="copyText('1755', '已複製膠囊密碼')">1755</button>
+                    </div>
+<!-- ... existing code ... -->
+    function toggleFold(id, triggerEl) {
+        const panel = document.getElementById(id);
+        if (!panel) return;
+        const isOpen = panel.classList.contains('open');
+        panel.classList.toggle('open', !isOpen);
+        if (triggerEl) triggerEl.classList.toggle('open', !isOpen);
+    }
+
+    let toastTimer;
+<!-- ... existing code ... -->
